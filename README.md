@@ -4,7 +4,7 @@
   <br>
   <p><img src="https://s2.loli.net/2022/06/16/xsVUGRrkbn1ljTD.png" width="240" alt="NoneBotPluginText"></p>
 </div>
-
+ 
 <div align="center">
 
 __✨基于nonebot2框架的插件，实现交互游戏恶魔轮盘赌✨__
